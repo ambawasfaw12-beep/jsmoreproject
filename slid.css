@@ -1,0 +1,106 @@
+      /* Base page styling just to make the trigger button look good */
+      body {
+          font-family: Arial, sans-serif;
+          padding: 20px;
+      }
+
+      .trigger-btn {
+          padding: 10px 20px;
+          background-color: #28a745;
+          color: white;
+          border: none;
+          border-radius: 4px;
+          cursor: pointer;
+          font-weight: bold;
+      }
+
+      /* Drawer Base Setup */
+      .side-drawer {
+          position: fixed;
+          top: 0;
+          right: 0;
+          width: 400px;
+          max-width: 100%;
+          height: 100vh;
+          background-color: #ffffff;
+          box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+          z-index: 1000;
+          padding: 20px;
+          box-sizing: border-box;
+
+          /* Crucial: Hide it off-screen to the right */
+          transform: translateX(100%);
+          transition: transform 0.3s ease-in-out;
+      }
+
+      /* The magic class that slides it in */
+      .side-drawer.open {
+          transform: translateX(0);
+      }
+
+      /* Background Overlay (Fixed for smooth fade transition) */
+      .drawer-overlay {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100vw;
+          height: 100vh;
+          background-color: rgba(0, 0, 0, 0.4);
+          z-index: 999;
+
+          /* Using opacity and visibility instead of display:none for smooth fade */
+          opacity: 0;
+          visibility: hidden;
+          transition: opacity 0.3s ease, visibility 0.3s ease;
+      }
+
+      .drawer-overlay.open {
+          opacity: 1;
+          visibility: visible;
+      }
+
+      /* Basic Form styling within the drawer */
+      .drawer-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          border-bottom: 1px solid #eee;
+          padding-bottom: 15px;
+          margin-bottom: 20px;
+      }
+
+      .close-btn {
+          background: none;
+          border: none;
+          font-size: 24px;
+          cursor: pointer;
+      }
+
+      .form-group {
+          margin-bottom: 15px;
+      }
+
+      .form-group label {
+          display: block;
+          margin-bottom: 5px;
+          font-weight: 600;
+      }
+
+      .form-group input {
+          width: 100%;
+          padding: 10px;
+          border: 1px solid #ccc;
+          border-radius: 4px;
+          box-sizing: border-box;
+      }
+
+      .submit-btn {
+          width: 100%;
+          padding: 12px;
+          background-color: #007bff;
+          color: white;
+          border: none;
+          border-radius: 4px;
+          cursor: pointer;
+          font-weight: bold;
+      }

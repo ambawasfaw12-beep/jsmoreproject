@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>employee</title>
+    <link rel="stylesheet" href="employe.css">
+</head>
+
+<body>
+    <nav class="navigation">
+        <div class="navigationcontainer">
+            <div class="logo">
+                <span class="logoofsite">Employees</span>
+            </div>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="employe.html">Employee</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <button id="addemployee">Add New Employee</button>
+            <div class="drawer-overlay"></div>
+            <div class="drawer-slide">
+                <div class="slide-header">
+                    <h2>Add New Employee</h2>
+                    <button class="exitbtn" id="closeDrawer">x</button>
+                </div>
+
+                <div class="formbox">
+                    <label for="empname">Full Name:</label>
+                    <input type="text" id="empname" placeholder="john">
+                </div>
+
+                <div class="formbox">
+                    <label for="empjob">Role:</label>
+                    <input type="text" id="empjob" placeholder="marketing">
+                </div>
+
+                <div class="formbox">
+                    <label for="empjob">Teamleder/Normal</label>
+                    <input type="text" id="level" placeholder="teamleder">
+                </div>
+
+                <div class="formbox">
+                    <label for="empjob">Is Avaliable</label>
+                    <div class="toggle">
+                        <button class="offbtn">Off</button>
+                        <button class="onbtn">On</button>
+                    </div>
+                </div>
+                <button class="submitbtn" id="save-employee">Save Employee</button>
+
+            </div>
+            <form>
+                <input type="text" name="" id="search-employee" class="input-box" placeholder="Search Em..">
+                <button id="search">Search</button>
+            </form>
+        </div>
+        <section class="card-container">
+
+        </section>
+    </main>
+
+    <script src="employe.js"></script>
+</body>
+
+</html>

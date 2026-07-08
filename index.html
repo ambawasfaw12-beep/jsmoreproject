@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <nav class="navigation">
+        <div class="navigationcontainer">
+            <div class="logo">
+                <span class="logoofsite">Employees</span>
+            </div>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="employe.html">Employee</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Dashborad</h1>
+        <div class="dashboard-grid">
+            <section class="statistics">
+                <h3>Statistics</h3>
+                <div class="data">
+                    <p>Total Employees: <span id="numemployee"></span></p>
+                    <p>Active: <span id="activeemployee"></span></p>
+                    <p>Inactive:<span id="inactiveemployee"></span></p>
+                </div>
+            </section>
+
+            <section class="teamLeader">
+                <h3>Team Leaders</h3>
+                <div class="leaderbox">
+                </div>
+            </section>
+
+            <section class="team">
+                <h3>Teams</h3>
+                <div class="teambox">
+                    <div class="itteam"></div>
+
+                    <div class="Communicationteam"></div>
+
+                    <div class="Marketing"></div>
+
+                    <div class="financeteam"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="index.js"></script>
+</body>
+
+</html>

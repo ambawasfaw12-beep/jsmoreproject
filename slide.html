@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="slid.css">
+</head>
+
+<body>
+
+    <!-- ADDED: The missing button that your JavaScript was looking for -->
+    <button id="addemployee" class="trigger-btn">Add New Employee</button>
+
+    <!-- Sliding Side Drawer Panel -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="side-drawer" id="employeeDrawer">
+        <div class="drawer-header">
+            <h2>Add New Employee</h2>
+            <button id="closeDrawer" class="close-btn">&times;</button>
+        </div>
+        <form class="drawer-form">
+            <div class="form-group">
+                <label for="empName">Full Name</label>
+                <input type="text" id="empName" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+                <label for="empRole">Role/Position</label>
+                <input type="text" id="empRole" placeholder="Software Engineer" required>
+            </div>
+            <button type="submit" class="submit-btn">Save Employee</button>
+        </form>
+    </div>
+
+    <script src="slid.js"></script>
+</body>
+
+</html>
